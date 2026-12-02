@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Desynia — Find the designer who makes it shine</title>
+<meta name="description" content="Search portfolios, compare styles and budgets, and hire a designer for your next project.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+<link rel="icon" href="assets/favicon.ico" sizes="any">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="theme-color" content="#1e1127">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-spark" viewBox="0 0 24 24"><path fill="currentColor" d="M12 1c.6 5.8 5.2 10.4 11 11-5.8.6-10.4 5.2-11 11-.6-5.8-5.2-10.4-11-11C6.8 11.4 11.400 6.800 12 1z"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10.500" cy="10.500" r="6.500"/><path d="M15.500 15.500 21 21"/></g></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path fill="currentColor" d="M12 21s-8-5.200-8-11a4.500 4.500 0 0 1 8-2.800A4.500 4.500 0 0 1 20 10c0 5.800-8 11-8 11z"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="m12 2 3 6.500 7 .9-5.100 4.800 1.300 7L12 17.800 5.800 21.200l1.300-7L2 9.400l7-.9z"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.600" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/><path d="M8.500 10.500h.01M12 10.500h.01M15.500 10.500h.01" stroke-width="2.400"/></g></symbol>
+  <symbol id="i-done" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.600" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m8 12.500 3 3 5-6"/></g></symbol>
+  <symbol id="i-bolt" viewBox="0 0 24 24"><path fill="currentColor" d="M13 2 4 14h6l-1 8 9-12h-6z"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><path fill="currentColor" d="M18 8h-1V6a5 5 0 0 0-10 0v2H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V10a2 2 0 0 0-2-2zM9 6a3 3 0 0 1 6 0v2H9zm3 11a2 2 0 1 1 0-4 2 2 0 0 1 0 4z"/></symbol>
+  <symbol id="i-done-solid" viewBox="0 0 24 24"><path d="m4.500 12.500 5 5 10-11" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round" d="M4 12h16m-6-6 6 6-6 6"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6"/></symbol>
+</svg>
+
+<div class="bg-top" aria-hidden="true">
+  <svg class="e-left" width="467" height="429" viewBox="0 0 467 429"><defs><linearGradient id="g1" x1="252.5" y1="289" x2="193.5" y2="-60.5" gradientUnits="userSpaceOnUse"><stop stop-color="#815497"/><stop offset="1" stop-color="#1E1127"/></linearGradient></defs><ellipse cx="233.5" cy="214.5" rx="233.5" ry="214.5" fill="url(#g1)"/></svg>
+  <svg class="e-right" width="355" height="341" viewBox="0 0 355 341"><defs><linearGradient id="g2" x1="177.5" y1="0" x2="177" y2="433.5" gradientUnits="userSpaceOnUse"><stop stop-color="#F5ABF3"/><stop offset="1" stop-color="#1E1127"/></linearGradient></defs><ellipse cx="177.5" cy="170.5" rx="177.5" ry="170.5" fill="url(#g2)"/></svg>
+</div>
+
+<header class="wrap header">
+  <div class="header-row">
+    <a class="logo" href="#top"><img class="logo-mark" src="assets/logo.svg" alt="" width="41" height="38">Desynia</a>
+    <nav class="nav">
+      <span class="nav-links"><a href="#catalog">Find a designer</a><a href="#prices">Prices</a><a href="#about">About us</a></span>
+      <a class="btn-pill signup" href="auth.html#role">Sign up</a>
+    </nav>
+    <button class="burger" type="button" aria-label="Menu" aria-expanded="false"><i></i><i></i><i></i></button>
+  </div>
+  <i class="hline"></i>
+</header>
+
+<main id="top">
+<section class="hero wrap">
+  <h1 class="reveal">Find the designer who makes it <em>shine</em></h1>
+  <p class="lead reveal" style="--d:.15s">Search portfolios, compare styles and budgets, and hire a designer for your next project.</p>
+  <form class="searchbar reveal" style="--d:.3s" id="searchForm">
+    <svg class="s-ico"><use href="#i-search"/></svg>
+    <input id="searchInput" type="text" placeholder="Try “Graphic” or “UI/UX”" aria-label="Search designers" autocomplete="off">
+    <button class="search-btn" type="submit"><span class="s-circle"><svg><use href="#i-spark"/></svg></span>Search</button>
+  </form>
+  <div class="chips reveal" style="--d:.45s" id="heroChips">
+    <button class="chip" type="button">Graphic</button><button class="chip" type="button">Web</button><button class="chip" type="button">Motion</button><button class="chip" type="button">3D</button>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true"><div class="ticker-track" id="tickerTrack"></div></div>
+
+<section class="wrap sec" id="catalog">
+  <h2 class="reveal">Find a <em>designer</em></h2>
+  <p class="sub reveal">Filter by category, compare rates, and open a profile to see the portfolio.</p>
+  <div class="filters reveal">
+    <div class="chips left" id="filters">
+      <button class="chip active" data-f="all">All</button><button class="chip" data-f="graphic">Graphic</button><button class="chip" data-f="web">Web</button><button class="chip" data-f="motion">Motion</button><button class="chip" data-f="3d">3D</button><button class="chip" data-f="ui">UI/UX</button><button class="chip" data-f="illustration">Illustration</button>
+    </div>
+    <div class="sort-wrap" id="sortWrap"><button class="sort" id="sortBtn" type="button" aria-haspopup="listbox"><span id="sortLabel">Top rated</span> <svg><use href="#i-down"/></svg></button>
+      <ul class="sort-menu" id="sortMenu" role="listbox"><li data-s="top" class="active">Top rated</li><li data-s="low">Lowest price</li><li data-s="high">Highest price</li><li data-s="jobs">Most jobs</li></ul></div>
+  </div>
+  <div class="grid" id="cards"></div>
+  <div class="more-row"><button class="btn-outline" type="button">View more <svg><use href="#i-arrow"/></svg></button></div>
+</section>
+
+<section class="wrap sec" id="how">
+  <h2 class="reveal">How it <em>works</em></h2>
+  <p class="sub reveal">Three steps, no guesswork. You always know what happens next.</p>
+  <div class="steps">
+    <article class="step s1 reveal"><span class="num">1</span><svg class="s-icon"><use href="#i-search"/></svg><h3>Find</h3><p>Search the catalog by category, skill, style, or budget and shortlist your favorites.</p></article>
+    <article class="step s2 reveal" style="--d:.15s"><span class="num">2</span><svg class="s-icon"><use href="#i-chat"/></svg><h3>Get in touch</h3><p>Chat with a designer, share your brief, and agree on scope, price, and deadline.</p></article>
+    <article class="step s3 reveal" style="--d:.3s"><span class="num">3</span><svg class="s-icon"><use href="#i-done"/></svg><h3>Receive the result</h3><p>Approve the work and only then the payment is released to the designer.</p></article>
+  </div>
+</section>
+
+<section class="wrap sec">
+  <h2 class="reveal">What people <em>say</em></h2>
+  <p class="sub reveal">Honest words from both sides of the table.</p>
+  <div class="reviews">
+    <div class="panel pd reveal">
+      <h3>From designers</h3>
+      <blockquote class="rev"><div class="stars"></div><p>“Clear briefs, fast replies, and payment released the moment I delivered. Exactly how every project should go.”</p><cite><b>Nika V.</b> · Illustrator</cite></blockquote>
+      <blockquote class="rev"><div class="stars"></div><p>“Desynia makes it easy to meet clients who value the work. My profile gets steady requests every week.”</p><cite><b>Artem V.</b> · Motion designer</cite></blockquote>
+      <a href="#" class="btn-pill wide pink">View more reviews</a>
+    </div>
+    <div class="panel pc reveal" style="--d:.15s">
+      <h3>From clients</h3>
+      <blockquote class="rev"><div class="stars"></div><p>“We found a brand designer in two days. The portfolios made the choice obvious.”</p><cite><b>Daria L.</b> · Founder, Bloomly</cite></blockquote>
+      <blockquote class="rev"><div class="stars"></div><p>“Holding the payment until approval gave us peace of mind. The result was spot on.”</p><cite><b>Marek P.</b> · Product lead, Stackly</cite></blockquote>
+      <a href="#" class="btn-pill wide lilac">View more reviews</a>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" id="signup">
+  <div class="cta reveal" data-role="designer">
+    <div class="toggle" id="roleToggle"><i class="knob"></i><button class="on" data-role="designer" type="button">designer</button><button data-role="client" type="button">client</button></div>
+    <h2>Are you a <em>designer ?</em></h2>
+    <div class="cta-right">
+      <p id="ctaText">Create a profile, showcase your cases, set your prices, and get requests from clients.</p>
+      <a href="auth.html#designer" class="btn-pill pink big" id="ctaBtn">Join as a designer</a>
+    </div>
+  </div>
+</section>
+
+<section class="wrap sec" id="about">
+  <h2 class="reveal">About us: why <em>Desynia</em></h2>
+  <p class="about-p reveal">Desynia connects people who need design with the designers who do it best. A good match starts with a portfolio, a clear price, and a safe way to work together.</p>
+  <div class="features">
+    <article class="feat reveal"><span class="f-ico"><svg><use href="#i-lock"/></svg></span><h3>Secure payment</h3><p>Your money stays on hold until you accept the result.</p></article>
+    <article class="feat reveal" style="--d:.15s"><span class="f-ico"><svg><use href="#i-done-solid"/></svg></span><h3>Verified portfolios</h3><p>Every case study is checked, so what you see is what you get.</p></article>
+    <article class="feat reveal" style="--d:.3s"><span class="f-ico"><svg><use href="#i-bolt"/></svg></span><h3>Quick selection</h3><p>Filter by skill, style, and budget, and shortlist in minutes.</p></article>
+  </div>
+</section>
+
+<section class="wrap sec" id="prices">
+  <div class="price reveal" id="pricePanel" data-role="designer" data-period="monthly">
+    <i class="p-decor d1"></i><i class="p-decor d2"></i>
+    <div class="p-tg">
+      <div class="tg lg" data-tg="role"><i class="knob"></i><button class="on" data-v="designer" type="button">designer</button><button data-v="client" type="button">client</button></div>
+      <div class="tg sm" data-tg="period"><i class="knob"></i><button class="on" data-v="monthly" type="button">monthly</button><button data-v="yearly" type="button">yearly - 20%</button></div>
+    </div>
+    <h2 id="priceTitle">Plans for <em>designers</em></h2>
+    <p class="p-sub" id="priceSub"></p>
+    <div class="plans" id="plans"></div>
+  </div>
+</section>
+
+<section class="wrap sec"><h2 class="reveal">Compare features</h2><div class="cmp reveal" id="cmp"></div></section>
+
+<section class="wrap sec"><h2 class="reveal">How billing works</h2>
+  <div class="bill reveal">
+    <article><span class="num n1">1</span><h3>Choose a plan</h3><p>Start with the plan that matches how you work. Browsing stays free either way.</p><b class="badge">Free to browse</b></article>
+    <article><span class="num n2">2</span><h3>Pay monthly or yearly</h3><p>Pay as you go, or pay for the year upfront and save 20%.</p><b class="badge">-20% yearly</b></article>
+    <article><span class="num n3">3</span><h3>Change or cancel</h3><p>Switch plans in one click. If you cancel, you keep access until the period ends.</p><b class="badge">No contracts</b></article>
+  </div>
+</section>
+
+<section class="wrap sec"><h2 class="reveal">Billing questions</h2><div class="faq-box faq-b reveal"><div class="faq-item"><div class="faq-in"><button class="faq-q" type="button"><span>Is browsing really free?</span><i class="pm"></i></button><div class="faq-a"><p>Yes. You can search the catalog, open profiles, and view case studies without paying or even signing up.</p></div></div></div><div class="faq-item"><div class="faq-in"><button class="faq-q" type="button"><span>Can I change my plan later?</span><i class="pm"></i></button><div class="faq-a"><p>Yes. Switch plans in one click whenever you need to, and the new plan applies right away.</p></div></div></div><div class="faq-item"><div class="faq-in"><button class="faq-q" type="button"><span>How is commission charged for designers?</span><i class="pm"></i></button><div class="faq-a"><p>Commission is taken only from completed, paid projects: 10% on Pro and 5% on Studio. There are no hidden fees.</p></div></div></div><div class="faq-item"><div class="faq-in"><button class="faq-q" type="button"><span>What happens if I cancel?</span><i class="pm"></i></button><div class="faq-a"><p>You keep access to your plan until the paid period ends, and you won’t be charged again.</p></div></div></div></div></section>
+
+<div class="faq-outer"><i class="fc f8"></i><i class="fc f7"></i>
+<section class="wrap sec faq-sec">
+  <div class="faq-head reveal"><h2>Questions <em>?</em></h2></div>
+  <div class="faq-box">
+    <div class="faq-item"><div class="faq-in"><button class="faq-q" type="button"><span>How do I find a designer for my project?</span><i class="pm"></i></button><div class="faq-a"><p>Open the catalog, choose a category, and filter by skills, style, and budget. Browse portfolios and reviews. If you’re not sure, describe your task in a brief and designers will reach out to you.</p></div></div></div>
+    <div class="faq-item"><div class="faq-in"><button class="faq-q" type="button"><span>Do I need to register to view designers?</span><i class="pm"></i></button><div class="faq-a"><p>No — the catalog is open to everyone. You only need an account to chat with a designer or place an order.</p></div></div></div>
+    <div class="faq-item"><div class="faq-in"><button class="faq-q" type="button"><span>How does secure payment work?</span><i class="pm"></i></button><div class="faq-a"><p>Your payment is held by the platform and released to the designer only after you approve the result.</p></div></div></div>
+    <div class="faq-item"><div class="faq-in"><button class="faq-q" type="button"><span>How much do designers’ services cost?</span><i class="pm"></i></button><div class="faq-a"><p>Every designer sets their own rates. Prices are shown on profiles, so you can compare before you reach out.</p></div></div></div>
+    <div class="faq-item"><div class="faq-in"><button class="faq-q" type="button"><span>How can I become a designer on the platform?</span><i class="pm"></i></button><div class="faq-a"><p>Sign up as a designer, create a profile, add your cases and prices, and start receiving requests.</p></div></div></div>
+  </div>
+</section></div>
+</main>
+
+<footer class="footer">
+  <div class="wrap foot-grid">
+    <div><a class="logo" href="#top"><img class="logo-mark" src="assets/logo.svg" alt="" width="41" height="38">Desynia</a><p>Where good ideas meet the people who can design them.</p></div>
+    <div><h4>Contacts</h4><a href="mailto:desynia@gmail.com">desynia@gmail.com</a><a href="#">Support chat</a></div>
+    <div><h4>Navigation</h4><a href="#catalog">Find a designer</a><a href="#prices">Prices</a><a href="#about">About us</a></div>
+    <div><h4>Socials</h4><a href="#">Instagram</a><a href="#">Behance</a><a href="#">LinkedIn</a></div>
+  </div>
+  <i class="hline full"></i>
+  <div class="wrap copy"><span>©</span> 2026 Desynia. All rights reserved.</div>
+</footer>
+
+<script src="common.js"></script>
+<script src="data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
